@@ -24,6 +24,10 @@ public class DecorationTarget extends DynamicResource implements IDecorationTarg
     super(IDecorationTarget.TYPE_ID);
   }
   
+  public DecorationTarget(ch.actifsource.core.Resource resource) {
+    super(resource, IDecorationTarget.TYPE_ID);
+  }
+  
   public DecorationTarget(IDynamicResourceRepository resourceRepository, ch.actifsource.core.Resource resource) {
     super(resourceRepository, resource, IDecorationTarget.TYPE_ID);
   }
@@ -59,4 +63,4 @@ public class DecorationTarget extends DynamicResource implements IDecorationTarg
   }
 
 }
-/* Actifsource ID=[4d723cb5-db37-11de-82b8-17be2e034a3b,baf76421-8909-11ee-8c45-e1520b23bcaf,4KiDLQU/P84ELw1azf4x79EhIrU=] */
+/* Actifsource ID=[4d723cb5-db37-11de-82b8-17be2e034a3b,baf76421-8909-11ee-8c45-e1520b23bcaf,qAbcxmaykW+y7GTEAhvI7tlyH6o=] */

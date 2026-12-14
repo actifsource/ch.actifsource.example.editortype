@@ -24,6 +24,10 @@ public class TestEnum extends DynamicResource implements ITestEnum {
     super(ITestEnum.TYPE_ID);
   }
   
+  public TestEnum(ch.actifsource.core.Resource resource) {
+    super(resource, ITestEnum.TYPE_ID);
+  }
+  
   public TestEnum(IDynamicResourceRepository resourceRepository, ch.actifsource.core.Resource resource) {
     super(resourceRepository, resource, ITestEnum.TYPE_ID);
   }
@@ -115,4 +119,4 @@ public class TestEnum extends DynamicResource implements ITestEnum {
   }
   
 }
-/* Actifsource ID=[4d723cb5-db37-11de-82b8-17be2e034a3b,53103338-9908-11ea-8568-8df113ebd62f,0Knp7/27VbG53jMcRtHcbyk1dNM=] */
+/* Actifsource ID=[4d723cb5-db37-11de-82b8-17be2e034a3b,53103338-9908-11ea-8568-8df113ebd62f,bj2xrmZl/zWptQD7IA/I8IBueq4=] */

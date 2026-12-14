@@ -24,6 +24,10 @@ public class SubElement extends DynamicResource implements ISubElement {
     super(ISubElement.TYPE_ID);
   }
   
+  public SubElement(ch.actifsource.core.Resource resource) {
+    super(resource, ISubElement.TYPE_ID);
+  }
+  
   public SubElement(IDynamicResourceRepository resourceRepository, ch.actifsource.core.Resource resource) {
     super(resourceRepository, resource, ISubElement.TYPE_ID);
   }
@@ -78,4 +82,4 @@ public class SubElement extends DynamicResource implements ISubElement {
   }
   
 }
-/* Actifsource ID=[4d723cb5-db37-11de-82b8-17be2e034a3b,390a54a0-8919-11ee-8c45-e1520b23bcaf,SklFwENljT42I0KfG7XPVy1o0Hw=] */
+/* Actifsource ID=[4d723cb5-db37-11de-82b8-17be2e034a3b,390a54a0-8919-11ee-8c45-e1520b23bcaf,jdYPkwoxhKq4bS5Eni/AljzsEwk=] */

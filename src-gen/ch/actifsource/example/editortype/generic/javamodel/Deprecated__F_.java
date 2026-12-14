@@ -24,6 +24,10 @@ public class Deprecated__F_ extends DynamicResource implements IDeprecated__F_ {
     super(IDeprecated__F_.TYPE_ID);
   }
   
+  public Deprecated__F_(ch.actifsource.core.Resource resource) {
+    super(resource, IDeprecated__F_.TYPE_ID);
+  }
+  
   public Deprecated__F_(IDynamicResourceRepository resourceRepository, ch.actifsource.core.Resource resource) {
     super(resourceRepository, resource, IDeprecated__F_.TYPE_ID);
   }
@@ -267,4 +271,4 @@ public class Deprecated__F_ extends DynamicResource implements IDeprecated__F_ {
   }
 
 }
-/* Actifsource ID=[4d723cb5-db37-11de-82b8-17be2e034a3b,4f49f4fb-43e2-11ed-bc1e-a3a444c7b7ac,IRh7W7pKsw2+/+OjdbxbGcG1SXE=] */
+/* Actifsource ID=[4d723cb5-db37-11de-82b8-17be2e034a3b,4f49f4fb-43e2-11ed-bc1e-a3a444c7b7ac,xk1cuKhYJNPsRqA7zdmX5uLfMTk=] */
